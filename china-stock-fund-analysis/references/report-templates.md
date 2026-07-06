@@ -50,6 +50,55 @@ Include:
 7. Sources and limitations
    - NAV/source URLs, report dates, holdings lag, benchmark methodology.
 
+## Event / Earnings Review
+
+Minimum output:
+
+1. `Event`: company, code, filing/announcement type, disclosure date, reporting period.
+2. `Headline read`: what changed and whether it supports, weakens, or leaves unchanged the key debate.
+3. `Variance table`:
+
+| Metric | Current | Prior/comparison | Change | Source |
+| --- | --- | --- | --- | --- |
+
+4. `Drivers`: revenue, margin, cost, impairment, cash flow, balance sheet, segment, and one-off items.
+5. `Risks and follow-up`: questions for management/filing review and data limitations.
+6. `Sources`: official filing URLs, access dates, and calculations by Codex.
+
+## Sector / Theme Primer
+
+1. Scope and angle.
+2. Industry-chain map.
+3. Policy and macro context.
+4. Public listed universe and peer set rationale.
+5. Key metrics table by company or fund.
+6. Idea buckets: direct beneficiary, second-order beneficiary, defensive/dividend, turnaround, and avoid/watch.
+7. Sources, missing data, and next checks.
+
+## Quant Screen / Backtest Note
+
+1. Question and hypothesis.
+2. Universe, period, benchmark, rebalance rule, transaction cost, and exclusions.
+3. Data audit: source, adjustment basis, missing values, survivorship limitations, suspensions/ST handling.
+4. Results table:
+
+| Strategy/screen | Total return | Annualized return | Volatility | Max drawdown | Sharpe-like | Turnover | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+
+5. Robustness checks: subperiods, parameter sensitivity, cost sensitivity, and benchmark comparison.
+6. Interpretation: what the result suggests, what it does not prove, and next checks.
+
+## Portfolio Risk Dashboard
+
+Minimum output:
+
+- `Scope`: holdings date, assets covered, missing data, benchmark.
+- `Allocation`: asset type, sector/theme, fund company/manager, single issuer, cash.
+- `Risk`: trailing return, volatility, max drawdown, concentration, overlap, correlation when data supports it.
+- `Watch items`: position concentration, style drift, fund overlap, liquidity, fees, policy/sector exposure.
+- `Scenarios`: rebalance or risk-reduction options framed as trade-offs, not instructions.
+- `Sources and assumptions`: user files, public prices/NAVs, formulas, and non-advice language.
+
 ## Short Note Format
 
 Use when the user asks for a quick read:
