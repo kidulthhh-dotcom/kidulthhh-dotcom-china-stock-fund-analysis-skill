@@ -1,0 +1,6 @@
+interface:
+  display_name: "China Stock Fund Analysis"
+  short_description: "Public-data workflow for China stocks and funds"
+  default_prompt: "Use $china-stock-fund-analysis to analyze a China A-share stock or mainland mutual fund using public sources."
+policy:
+  allow_implicit_invocation: true
