@@ -98,3 +98,40 @@ Checklist:
 - Facts, calculations, and judgment are separated.
 - Limitations and next checks are concrete.
 - The note does not give personalized investment advice or execution instructions.
+
+## 5.5 Model Execution and Acceptance Checklist
+
+Use this checklist when handing the skill to another model for continued work, final review, or release preparation.
+
+Capability map:
+
+1. Data and provenance: `scripts/public_cn_market_data.py`, `scripts/cn_finance/contracts.py`, and `scripts/cn_finance/providers.py`.
+2. Quant research: `scripts/quant_research.py`, `scripts/cn_finance/quant.py`, and `scripts/cn_finance/strategy.py`.
+3. Portfolio diagnostics: `scripts/portfolio_analysis.py` and `scripts/scenario_stress.py`.
+4. Investor monitoring: `scripts/watchlist_monitor.py`.
+5. Company fundamentals: `scripts/fundamental_analysis.py`.
+6. Knowledge workflow: `scripts/knowledge_cards.py`.
+7. Research-note composition: `scripts/compose_research_note.py`.
+8. Validation gate: `scripts/validate_skill.py`.
+
+Execution order for a release-quality pass:
+
+1. Read `SKILL.md` and this playbook.
+2. Inspect only task-relevant references before editing.
+3. Run `python china-stock-fund-analysis/scripts/validate_skill.py` before and after material changes.
+4. Keep every new workflow dependency-free unless the dependency is optional and documented in `pyproject.toml`.
+5. Preserve public-data defaults: no paid terminals, no logged-in scraping, no hidden data assumptions.
+6. For every new helper output, include `method`, source/input paths, assumptions, `risk_flags` or `limitations`, and beginner-facing caveats when appropriate.
+7. If a helper produces JSON meant for reports, add a summarizer branch in `scripts/compose_research_note.py`.
+8. If a helper becomes part of the core skill, add it to `scripts/validate_skill.py`.
+
+Acceptance gates:
+
+- `python china-stock-fund-analysis/scripts/validate_skill.py` returns `status: ok`.
+- `python -m compileall -q china-stock-fund-analysis/scripts china-stock-fund-analysis/tests` succeeds.
+- `quick_validate.py china-stock-fund-analysis` succeeds.
+- `git diff --check -- china-stock-fund-analysis` has no whitespace errors.
+- The skill can answer both advanced quant questions and beginner questions without turning outputs into buy/sell advice.
+- Any missing live dependency, such as `akshare`, `reportlab`, or `pytest`, is reported as an environment limitation rather than hidden as a code failure.
+
+Do not mark the skill complete merely because one script works. Completion means the changed capability is discoverable from `SKILL.md`, covered by a smoke path in `validate_skill.py`, and explainable to both analyst and beginner users.

@@ -99,6 +99,19 @@ Minimum output:
 - `Scenarios`: rebalance or risk-reduction options framed as trade-offs, not instructions.
 - `Sources and assumptions`: user files, public prices/NAVs, formulas, and non-advice language.
 
+## Script Output Research Note
+
+Use `scripts/compose_research_note.py` when several helper scripts have produced JSON outputs and the user needs one readable Markdown note before a formal PDF.
+
+Required sections:
+
+- `60秒版`: the first few findings in plain language.
+- `主要发现`: portfolio, scenario stress, fundamental attribution, watchlist, quant, data-envelope, and factor findings grouped as bullets.
+- `风险与限制`: risk flags, scenario loss contributors, margin/cash-flow/valuation alerts, watchlist alerts, data quality flags, execution constraints, short-sample warnings, and source limitations.
+- `小白解释`: include when `--beginner` is used, especially for concentration, fund overlap, scenario stress, fundamental attribution, watchlist alerts, and backtest caveats.
+- `方法与复现`: list helper methods and input JSON paths.
+- `下一步检查`: source/date/field verification, primary-source checks, and suitability context.
+
 ## Short Note Format
 
 Use when the user asks for a quick read:

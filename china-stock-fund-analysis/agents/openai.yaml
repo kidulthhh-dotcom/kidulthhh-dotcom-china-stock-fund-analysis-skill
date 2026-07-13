@@ -1,6 +1,6 @@
 interface:
-  display_name: "China Stock Fund Analysis"
-  short_description: "Public-data workflows for China stocks, funds, portfolios, and simple quant research"
-  default_prompt: "Use $china-stock-fund-analysis to analyze a China stock, fund, sector, portfolio, or simple quant strategy using public sources."
+  display_name: "中国股票基金分析"
+  short_description: "用公开数据分析A股、基金、组合、量化策略和投资风险"
+  default_prompt: "Use $china-stock-fund-analysis 分析一只中国股票、基金、组合或量化想法，并用公开来源、可复现脚本和小白友好的风险框架解释。"
 policy:
   allow_implicit_invocation: true

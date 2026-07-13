@@ -1,0 +1,42 @@
+{
+  "title": "A股多维市场晨报",
+  "subtitle": "跨资产信号、资金流与情景推演｜版式样例（非实时数据）",
+  "as_of": "2026-07-11 08:00 CST",
+  "author": "China Stock Fund Analysis Skill",
+  "confidentiality": "仅供研究讨论｜样例中的数字不代表实时行情",
+  "regime": {"label": "中性震荡", "confidence": "中等", "risk_bias": "均衡偏防御"},
+  "key_conclusions": [
+    "风险资产缺少单一强驱动，市场更可能维持结构性轮动。",
+    "美元与美债收益率的组合仍是A股成长风格能否扩张的关键外部约束。",
+    "ETF资金若不能连续三日确认，单日净流入不足以证明趋势反转。"
+  ],
+  "indicators": [
+    {"name": "上证指数", "value": "示例值", "change": "+0.4%", "signal": "中性"},
+    {"name": "VIX", "value": "示例值", "change": "-2.1%", "signal": "风险缓和"},
+    {"name": "美元指数", "value": "示例值", "change": "+0.2%", "signal": "偏紧"}
+  ],
+  "drivers": [
+    {"title": "美元与利率约束", "tag": "Interpretation", "evidence": "美元指数与长端美债收益率同步偏强（样例）。", "chain": "美元和实际利率上行 → 全球流动性边际收紧 → 高估值资产折现率上升 → 成长风格承压。", "implication": "在外部约束缓解前，风格扩散的持续性仍需成交额与市场宽度确认。", "invalidation": "美元指数与实际利率连续回落，同时成长板块放量扩散。"}
+  ],
+  "flows": [
+    {"channel": "宽基ETF", "direction": "净流入", "magnitude": "示例：12亿元", "quality": "演示数据", "interpretation": "需要连续性与价格结构共同确认。"},
+    {"channel": "北向代理", "direction": "未核验", "magnitude": "N/A", "quality": "不可用", "interpretation": "不以缺失数据推断外资意图。"}
+  ],
+  "scenarios": [
+    {"name": "乐观", "probability": "20%-30%", "triggers": "外部利率回落、成交放大、宽度改善", "implications": "成长与顺周期共同扩散", "invalidation": "放量冲高回落且宽度恶化"},
+    {"name": "基准", "probability": "50%-60%", "triggers": "宏观信号分化、成交维持区间", "implications": "主题轮动、指数震荡", "invalidation": "关键指数放量突破或跌破区间"},
+    {"name": "悲观", "probability": "15%-25%", "triggers": "美元与利率上行、风险事件升温", "implications": "防御占优、波动率抬升", "invalidation": "外部风险快速消退且资金回流"}
+  ],
+  "risks": [
+    {"risk": "流动性反转", "severity": "高", "horizon": "1-4周", "signal": "成交萎缩、ETF转为连续净赎回", "response": "复核风险暴露与情景假设"},
+    {"risk": "主题拥挤", "severity": "中", "horizon": "数日-2周", "signal": "高位放量滞涨、龙头宽度收窄", "response": "区分趋势与短期情绪"}
+  ],
+  "sections": [
+    {"title": "A股结构观察", "paragraphs": ["本页用于展示正式报告的正文层级、中文排版和留白。实际报告应补充可核验的指数、成交、宽度、行业和ETF数据。"], "bullets": ["先给市场阶段判断，再展开证据。", "每个关键判断必须给出失效信号。"]}
+  ],
+  "sources": [
+    {"id": "S1", "name": "版式演示来源", "url": "https://example.com", "accessed": "2026-07-11"}
+  ],
+  "methodology": ["样例仅验证报告结构与PDF渲染，不构成当日市场分析。", "情景概率使用区间表达，合计范围允许因不确定性存在轻微重叠。"],
+  "limitations": ["所有市场数字均为演示字段，正式报告必须替换为带时间戳和来源的真实数据。"]
+}

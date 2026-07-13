@@ -1,0 +1,15 @@
+[project]
+name = "china-stock-fund-analysis-skill"
+version = "0.13.1"
+description = "Public-data China stock, fund, portfolio, and quant research skill resources."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+data = ["akshare"]
+report = ["reportlab"]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
